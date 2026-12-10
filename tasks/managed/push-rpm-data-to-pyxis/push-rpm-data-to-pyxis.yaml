@@ -127,7 +127,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: push-rpm-data-to-pyxis
-      image: quay.io/konflux-ci/release-service-utils@sha256:1ce2457923e826e961f45b3baf1f060145f15f07d476065b4342068ab6e67430
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:07c026018e7a9a107ad771b30010ca20f0e9c68bdb98c2f29b7312c34bc146c2
       computeResources:
         limits:
           memory: 1280Mi

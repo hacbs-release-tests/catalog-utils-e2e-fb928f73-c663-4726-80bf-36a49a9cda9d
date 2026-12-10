@@ -95,7 +95,7 @@ spec:
 
   steps:
     - name: update-fbc-catalog
-      image: quay.io/konflux-ci/release-service-utils@sha256:9db766526d3f463a994fb6323f5f6b32f5f4ccc83fa2194d3cbd34a2a01f5e74
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:07c026018e7a9a107ad771b30010ca20f0e9c68bdb98c2f29b7312c34bc146c2
       computeResources:
         limits:
           memory: 512Mi
